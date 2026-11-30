@@ -24,7 +24,7 @@
 
 <!-- بٹن 1 -->
 <div align="center">
-  <a href="https://share.google/sJqMRJZDB63ocJYn7">
+  <a href="https://share.google/f41JTxUSJl0Dn3I9D">
     <img src="https://img.shields.io/badge/DOWNLOAD-F9A825?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F9A825" alt="Download" />
   </a>
 </div>
@@ -203,7 +203,7 @@
 
 <!-- بٹن 2 -->
 <div align="center">
-  <a href="https://share.google/sJqMRJZDB63ocJYn7">
+  <a href="https://share.google/f41JTxUSJl0Dn3I9D">
     <img src="https://img.shields.io/badge/DOWNLOAD-F9A825?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F9A825" alt="Download" />
   </a>
 </div>
@@ -322,7 +322,7 @@
 
 <!-- بٹن 3 -->
 <div align="center">
-  <a href="https://share.google/sJqMRJZDB63ocJYn7">
+  <a href="https://share.google/f41JTxUSJl0Dn3I9D">
     <img src="https://img.shields.io/badge/DOWNLOAD-F9A825?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F9A825" alt="Download" />
   </a>
 </div>
